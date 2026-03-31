@@ -88,7 +88,7 @@
                         </constraints>
                     </view>
                     <connections>
-                        <outlet property="numLabel1" destination="27d-1e-H95" id="SGD-5c-PrW"/>
+                        <outlet property="numLabel1" destination="rbx-GT-7K3" id="Ez4-AI-CGU"/>
                         <outlet property="numLabel2" destination="5v0-AD-Bib" id="VcX-Ct-9qa"/>
                         <outlet property="numLabel3" destination="96F-hk-aaq" id="1Mc-Qz-TXC"/>
                         <outlet property="numLabel4" destination="N1Y-ja-LpO" id="nUb-FZ-lQd"/>
